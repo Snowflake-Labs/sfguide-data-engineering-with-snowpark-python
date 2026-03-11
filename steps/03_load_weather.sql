@@ -14,7 +14,7 @@ USE WAREHOUSE HOL_WH;
 
 
 -- ----------------------------------------------------------------------------
--- Step #1: Connect to weather data in Marketplace
+-- Step #1: Connect to weather data in Marketplace in Reading
 -- ----------------------------------------------------------------------------
 
 /*---
